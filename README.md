@@ -1,10 +1,37 @@
 # Relativistic ray tracing
 
-Numerical investigation of null geodesics, critical photon capture and gravitational lensing in Schwarzschild and Kerr spacetimes. The project compares numerical integrators against high-precision scattering quadrature, and constructs observer-screen images by integrating the separable Kerr geodesic equations.
+# Relativistic Ray Tracing
 
-![Schwarzschild thin-disk image](results/schwarzschild/accretion_disk.png)
+Numerical investigation of null geodesics, gravitational lensing,
+and critical photon dynamics in Schwarzschild and Kerr spacetimes.
+The framework implements relativistic ray tracing, Hamiltonian
+dynamics, high-precision reference quadrature, and systematic
+numerical convergence analysis.
 
-*Backward ray tracing of a toy, optically thick equatorial disk; Schwarzschild spacetime, inclination 75°, 600 × 600 rays. False colour and nonlinear tone mapping; not an observed image.*
+<table>
+  <tr>
+    <td align="center">
+      <img src="results/schwarzschild/accretion_disk.png" width="100%">
+      <br>
+      <b>Schwarzschild spacetime</b>
+      <br>
+      Spin a = 0.0
+    </td>
+    <td align="center">
+      <img src="results/kerr/accretion_disk.png" width="100%">
+      <br>
+      <b>Kerr spacetime</b>
+      <br>
+      Spin a = 0.9
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Numerically integrated null geodesics at an observer
+  inclination of 75°. Each image consists of 360,000 rays.
+  Illustrative emissivity and false-colour rendering.</i>
+</p>
 
 ## Research question
 
