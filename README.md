@@ -32,6 +32,7 @@ numerical convergence analysis.
   inclination of 75°. Each image consists of 360,000 rays.
   Illustrative emissivity and false-colour rendering.</i>
 </p>
+
 ## Numerical highlights
 
 | Metric | Result |
