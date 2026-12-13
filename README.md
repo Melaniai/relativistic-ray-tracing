@@ -32,7 +32,22 @@ numerical convergence analysis.
   inclination of 75°. Each image consists of 360,000 rays.
   Illustrative emissivity and false-colour rendering.</i>
 </p>
+## Numerical highlights
 
+| Metric | Result |
+|---|---:|
+| Integrated null geodesics | 720,000 |
+| Failed or unresolved rays | 0 |
+| Critical impact parameter | 5.196152422706632 |
+| Strong-deflection coefficient | 0.9999810254 |
+| Theoretical coefficient | 1.0000000000 |
+| RK4 empirical convergence order | 4.1287 |
+| DOP853 classification accuracy | 22/22 |
+| Reference quadrature precision | 60 decimal digits |
+| Automated validation tests | 16/16 passed |
+
+Results correspond to the specified numerical configurations
+and simulation parameters.
 ## Research question
 
 How does numerical integration error affect photon capture classification and scattering-angle accuracy near the unstable Schwarzschild photon sphere? How accurately can the same conserved-potential formulation reproduce the spin-dependent Kerr critical curve?
