@@ -81,17 +81,6 @@ The convergence slopes come from a separate fixed-step sweep. The fitted slope o
 ![Strong deflection](results/strong_deflection.png)
 ![Photon trajectories](results/photon_orbits.png)
 
-## Kerr spacetime
-
-![Kerr disk](results/kerr/accretion_disk.png)
-
-*Spin a = 0.9, inclination 75°. The disk follows positive-angular-velocity equatorial circular orbits outside its ISCO. Each pixel is traced numerically; the emissivity and colour map are illustrative.*
-
-![Kerr critical curves](results/kerr_shadows.png)
-![Screen diagnostics](results/kerr/screen_diagnostics.png)
-![Inclined photon trajectories](results/kerr_3d_trajectories.png)
-
-The tests compare numerical vacuum capture maps with independent analytic spherical-photon-orbit critical curves for spins 0, ±0.9 and 0.99; test spin-reflection symmetry; and compare disk-hit radii under step refinement. The two included renders each use 360,000 rays with no unresolved or failed rays in those particular configurations.
 
 ## Repository structure
 
