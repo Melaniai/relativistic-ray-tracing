@@ -1,4 +1,4 @@
-# Relativistic ray tracing
+
 
 # Relativistic Ray Tracing
 
