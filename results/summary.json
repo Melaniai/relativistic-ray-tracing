@@ -1,0 +1,20 @@
+{
+  "critical_impact": 5.196152422706632,
+  "classification_correct_out_of_22": {
+    "Euler": 12,
+    "Verlet": 15,
+    "RK4": 20,
+    "RK45": 21,
+    "DOP853": 22
+  },
+  "convergence_slopes": {
+    "Euler": 1.0265294236959912,
+    "Verlet": 2.0001604940394384,
+    "RK4": 4.128712875898137
+  },
+  "strong_deflection_slope": 0.9999810254415865,
+  "schwarzschild_screen_capture_agreement_outside_margin": 1.0,
+  "screen_margin": 0.03,
+  "screen_unresolved": 0,
+  "screen_radial_residual": 6.196577695405381e-10
+}

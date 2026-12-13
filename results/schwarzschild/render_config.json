@@ -1,0 +1,19 @@
+{
+  "spin": 0.0,
+  "inclination_deg": 75.0,
+  "resolution": 600,
+  "extent": 23.0,
+  "outer_radius": 25.0,
+  "isco": 6.0,
+  "step": 0.012,
+  "counts": {
+    "unresolved": 0,
+    "captured": 9606,
+    "escaped": 237010,
+    "disk_hit": 113384,
+    "failed": 0
+  },
+  "tone_mapping": "asinh(35 * flux / q995) / asinh(35), raised to 0.55",
+  "max_active_radial_residual": 6.2073313156219e-10,
+  "max_active_scaled_polar_residual": 3.393753177855863e-11
+}
